@@ -1,0 +1,266 @@
+{
+  "estados": [
+    {
+      "id": "mex",
+      "name_es": "Ciudad de México",
+      "caracter": "墨西哥城",
+      "pinyin": "Mò xī gē chéng",
+      "lat": 19.4258,
+      "lon": -99.1269
+    },
+    {
+      "id": "jal",
+      "name_es": "Jalisco",
+      "caracter": "哈利斯科州",
+      "pinyin": "Hā lì sī kē zhōu",
+      "lat": 20.1234,
+      "lon": -103.8245
+    },
+    {
+      "id": "nle",
+      "name_es": "Nuevo León",
+      "caracter": "新莱昂州",
+      "pinyin": "Xīn lái áng zhōu",
+      "lat": 25.4567,
+      "lon": -100.1234
+    },
+    {
+        "id":"ag",
+        "name_es":"Aguascalientes",
+        "caracter":"阿瓜斯卡连特斯州",
+        "pinyin":"Ā guā sī kǎ lián tè sī zhōu",
+        "lat":22.0234,
+        "lon":-102.4567
+    },
+    {
+        "id":"bc",
+        "name_es":"Baja California",
+        "caracter":"下加利福尼亚州",
+        "pinyin":"Xià jiā lì fú ní yǎ zhōu",
+        "lat":30.7123,
+        "lon":-115.4567
+    },
+    {
+        "id":"bcs",
+        "name_es":"Baja California Sur",
+        "caracter":"下加利福尼亚州南部",
+        "pinyin":"Xià jiā lì fú ní yǎ zhōu nán bù",
+        "lat":24.8234,
+        "lon":-110.8567
+    },
+    {
+        "id":"camp",
+        "name_es":"Campeche",
+        "caracter":"坎佩切州",
+        "pinyin":"Kǎn pèi qiē zhōu",
+        "lat":19.3234,
+        "lon":-90.1567
+    },
+    {
+        "id":"chis",
+        "name_es":"Chiapas",
+        "caracter":"恰帕斯州",
+        "pinyin":"Qià pà sī zhōu",
+        "lat":17.1234,
+        "lon":-93.3451
+    },
+    {
+        "id":"chih",
+        "name_es":"Chihuahua",
+        "caracter":"奇瓦瓦州",
+        "pinyin":"Qí wǎ wǎ zhōu",
+        "lat":27.8234,
+        "lon":-105.9567
+    },
+    {
+        "id":"coah",
+        "name_es":"Coahuila",
+        "caracter":"科阿韦拉州",
+        "pinyin":"Kē ā wéi lā zhōu",
+        "lat":27.5234,
+        "lon":-101.5678
+    },
+    {
+        "id":"col",
+        "name_es":"Colima",
+        "caracter":"科利马州",
+        "pinyin":"Kē lì mǎ zhōu",
+        "lat":18.9234,
+        "lon":-103.8567
+    },
+    {
+        "id":"dgo",
+        "name_es":"Durango",
+        "caracter":"杜兰戈州",
+        "pinyin":"Dù lán gē zhōu",
+        "lat":24.7234,
+        "lon":-104.4789
+    },
+    {
+        "id":"gua",
+        "name_es":"Guanajuato",
+        "caracter":"瓜纳华托州",
+        "pinyin":"Guā nà huá tuō zhōu",
+        "lat":20.8234,  
+        "lon":-101.5678
+    },
+    {
+        "id":"gro",
+        "name_es":"Guerrero",
+        "caracter":"格雷罗州",
+        "pinyin":"Gé léi luó zhōu",
+        "lat":17.1234,
+        "lon":-99.7890
+    },
+    {
+        "id":"hgo",
+        "name_es":"Hidalgo",
+        "caracter":"伊达尔戈州",
+        "pinyin":"Yī dá ěr gé zhōu",
+        "lat":20.3234,
+        "lon":-98.5678
+    },
+    {
+        "id":"jal",
+        "name_es":"Jalisco",
+        "caracter":"哈利斯科州",
+        "pinyin":"Hā lì sī kē zhōu",
+        "lat":20.3567,
+        "lon":-103.5678
+    },
+    {
+        "id":"mex",
+        "name_es":"México",
+        "caracter":"墨西哥州",
+        "pinyin":"Mò xī gē zhōu",
+        "lat":19.2345,
+        "lon":-99.4567
+    },
+    {
+        "id":"mich",
+        "name_es":"Michoacán",
+        "caracter":"米却肯州",
+        "pinyin":"Mǐ què kěn zhōu",
+        "lat":19.1234,
+        "lon":-101.5678
+    },
+    {
+        "id":"mor",
+        "name_es":"Morelos",
+        "caracter":"莫雷洛斯州",
+        "pinyin":"Mò léi luò sī zhōu",
+        "lat":18.4234,
+        "lon":-99.2345
+    },
+    {   "id":"nay",
+        "name_es":"Nayarit",
+        "caracter":"纳亚里特州",
+        "pinyin":"Nà yà lǐ tè zhōu",
+        "lat":21.3234,
+        "lon":-105.1234
+    },
+    {
+        "id":"oax",
+        "name_es":"Oaxaca",
+        "caracter":"瓦哈卡州",
+        "pinyin":"Wǎ hā kǎ zhōu",
+        "lat":17.3456,
+        "lon":-96.5234
+    },
+    {
+        "id":"pue",
+        "name_es":"Puebla",
+        "caracter":"普埃布拉州",
+        "pinyin":"Pǔ āi bù lā zhōu",
+        "lat":19.3456,
+        "lon":-98.0234
+    },
+    {
+        "id":"qro",
+        "name_es":"Querétaro",
+        "caracter":"克雷塔罗州",
+        "pinyin":"Kè léi tǎ luó zhōu",
+        "lat":20.7234,
+        "lon":-100.1567
+    },
+    {
+        "id":"qroo",
+        "name_es":"Quintana Roo",
+        "caracter":"金塔纳罗奥州",
+        "pinyin":"Jīn tǎ nà luó ào zhōu",
+        "lat":19.4234,
+        "lon":-88.2345
+    },
+    {
+        "id":"slp",
+        "name_es":"San Luis Potosí",
+        "caracter":"圣路易斯波托西州",
+        "pinyin":"Shèng lù yì sī bō tuō xī zhōu",
+        "lat":22.4234,
+        "lon":-100.7890
+    },
+    {   "id":"sin",
+        "name_es":"Sinaloa",
+        "caracter":"锡那罗亚州",
+        "pinyin":"Xī nà luó yǎ zhōu",
+        "lat":25.4234,
+        "lon":-107.2345
+    },
+    {
+        "id":"son",
+        "name_es":"Sonora",
+        "caracter":"索诺拉州",
+        "pinyin":"Suǒ nuò lā zhōu",
+        "lat":29.5234,
+        "lon":-110.1234
+    },
+    {
+        "id":"tab",
+        "name_es":"Tabasco",
+        "caracter":"塔巴斯科州",
+        "pinyin":"Tǎ bā sī kē zhōu",
+        "lat":17.5234,
+        "lon":-92.4567
+    },
+    {
+        "id":"tamps",
+        "name_es":"Tamaulipas",
+        "caracter":"塔毛利帕斯州",
+        "pinyin":"Tǎ máo lì pà sī zhōu",
+        "lat":22.8234,
+        "lon":-98.7890
+    },
+    {
+        "id":"tlax",
+        "name_es":"Tlaxcala",
+        "caracter":"特拉斯卡拉州",
+        "pinyin":"Tè lā sī kǎ lā zhōu",
+        "lat":19.5234,
+        "lon":-98.0789
+    },
+    {
+        "id":"ver",
+        "name_es":"Veracruz",
+        "caracter":"韦拉克鲁斯州",
+        "pinyin":"Wéi lā kè lǔ sī zhōu",
+        "lat":19.4234,
+        "lon":-96.3567
+    },
+    {
+        "id":"yuc",
+        "name_es":"Yucatán",
+        "caracter":"尤卡坦州",
+        "pinyin":"Yóu kǎ tǎn zhōu",
+        "lat":20.4234,
+        "lon":-89.3456
+    },
+    {
+        "id":"zac",
+        "name_es":"Zacatecas",
+        "caracter":"萨卡特卡斯州",
+        "pinyin":"Sà kǎ tè kǎ sī zhōu",
+        "lat":22.5234,
+        "lon":-102.3456
+    }
+  ]
+}

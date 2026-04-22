@@ -1,0 +1,260 @@
+{
+    "capitales":[
+        {
+            "id":"agu",
+            "name_es":"Aguascalientes",
+            "caracter":"阿瓜斯卡连斯特斯",
+            "pinyin":"Ā guā sī kǎ lián tè sī",
+            "lat":21.8853,
+            "lon":-102.2916
+        },
+        {
+            "id":"bc",
+            "name_es":"Mexicali",
+            "caracter":"墨西卡利 ",
+            "pinyin":"Mò xī kǎ lì",
+            "lat":32.6633,
+            "lon":-115.4678
+        },
+        {
+            "id":"bcs",
+            "name_es":"La Paz",
+            "caracter":"拉巴斯",
+            "pinyin":"Lā bā sī",
+            "lat":24.1422,
+            "lon":-110.3108
+        },
+        {
+            "id":"cam",
+            "name_es":"Campeche",
+            "caracter":"坎佩切",
+            "pinyin":"Kǎn pèi qiē",
+            "lat":19.8301,
+            "lon":-90.5349
+        },
+        {
+            "id":"coah",
+            "name_es":"Saltillo",
+            "caracter":"萨尔蒂略",
+            "pinyin":"Sà ěr dì lüè",
+            "lat":25.4232,
+            "lon":-100.9931
+        },
+        {
+            "id":"col",
+            "name_es":"Colima",
+            "caracter":"科利马",
+            "pinyin":"Kē lì mǎ",
+            "lat":19.1228,
+            "lon":-103.6534
+        },
+        {
+            "id":"chis",
+            "name_es":"Chiapas",
+            "caracter":"图斯特拉-古铁雷斯",
+            "pinyin":"Tú sī tè lā - Gǔ tiě léi sī",
+            "lat":16.7569,
+            "lon":-93.1292
+        },
+        {
+            "id":"chih",
+            "name_es":"Chihuahua",
+            "caracter":"奇瓦瓦",
+            "pinyin":"Qí wǎ wǎ",
+            "lat":28.6329,
+            "lon":-106.0691
+        },
+        {
+            "id":"cdmx",
+            "name_es":"Ciudad de México",
+            "caracter":"墨西哥城",
+            "pinyin":"Mò xī gē chéng",
+            "lat":19.4326,
+            "lon":-99.1332
+        },
+        {
+            "id":"dgo",
+            "name_es":"Durango",
+            "caracter":"杜兰戈",
+            "pinyin":"Dù lán gē",
+            "lat":24.0277,
+            "lon":-104.6532
+        },
+        {
+            "id":"gto",
+            "name_es":"Guanajuato",
+            "caracter":"瓜纳华托",
+            "pinyin":"Guā nà huá tuō",
+            "lat":21.0190,
+            "lon":-101.2574
+        },
+        {
+            "id":"gro",
+            "name_es":"chilpancingo",
+            "caracter":"奇尔潘辛戈",
+            "pinyin":"Qí ěr pān xīn xīng",
+            "lat":17.4392,
+            "lon":-99.5451
+        },
+        {
+            "id":"hgo",
+            "name_es":"Pachuca",
+            "caracter":"帕丘卡",
+            "pinyin":"Pà qiū kǎ",
+            "lat":20.0911,
+            "lon":-98.7628
+        },
+        {
+            "id":"jal",
+            "name_es":"Guadalajara",
+            "caracter":"瓜达拉哈拉",
+            "pinyin":"Guā dá lā hā lā",
+            "lat":20.6597,
+            "lon":-103.3496
+        },
+        {
+            "id":"mex",
+            "name_es":"Toluca",
+            "caracter":"托卢卡",
+            "pinyin":"Tuō lú kǎ",
+            "lat":19.2826,
+            "lon":-99.6557
+        },
+        {
+            "id":"mich",
+            "name_es":"Morelia",
+            "caracter":"莫雷利亚",
+            "pinyin":"Mò léi lì yà",
+            "lat":19.5665,
+            "lon":-101.7068
+        },
+        {
+            "id":"mor",
+            "name_es":"Cuernavaca",
+            "caracter":"库尔纳瓦卡",
+            "pinyin":"Kù ěr nà wǎ kǎ",
+            "lat":18.9186,
+            "lon":-99.2342
+        },
+        {
+            "id":"nay",
+            "name_es":"Tepic",
+            "caracter":"特皮克",
+            "pinyin":"Tè pí kè",
+            "lat":21.5017,
+            "lon":-104.8958
+        },
+        {
+            "id":"nl",
+            "name_es":"Monterrey",
+            "caracter":"蒙特雷",
+            "pinyin":"Méng tè léi",
+            "lat":25.6866,
+            "lon":-100.3161         
+        },
+        {
+            "id":"oax",
+            "name_es":"Oaxaca",
+            "caracter":"瓦哈卡",
+            "pinyin":"Wǎ hā kǎ",
+            "lat":17.0732,
+            "lon":-96.7266
+        },
+        {
+            "id":"pue",
+            "name_es":"Puebla",
+            "caracter":"普埃布拉",
+            "pinyin":"Pǔ āi bù lā",
+            "lat":19.0414,
+            "lon":-98.2063
+        },
+        {
+            "id":"qro",
+            "name_es":"Querétaro",
+            "caracter":"克雷塔罗",
+            "pinyin":"Kè léi tǎ luó",
+            "lat":20.5888,
+            "lon":-100.3899
+        },
+        {
+            "id":"qroo",
+            "name_es":"Chetumal",
+            "caracter":"切图马尔",
+            "pinyin":"Qiē tú mǎ ěr",
+            "lat":18.5048,
+            "lon":-88.2965
+        },
+        {
+            "id":"slp",
+            "name_es":"San Luis Potosí",
+            "caracter":"圣路易斯波托西",
+             "pinyin":"Shèng lù yì sī bō tuō xī",
+             "lat":22.1565,
+             "lon":-100.9855
+         },
+         {
+             "id":"sin",
+             "name_es":"Culiacán",
+             "caracter":"库利亚坎 ",
+             "pinyin":"Kù lì yà kǎn ",
+             "lat":24.8091,
+             "lon":-107.3940
+         },
+         {
+             "id":"son",
+             "name_es":"Hermosillo",
+             "caracter":"埃莫西约 ",
+             "pinyin":"Āi mò xī yuē ",
+             "lat":29.0729,
+             "lon":-110.9559
+         },
+         {
+             "id":"tab",
+             "name_es":"Villahermosa",
+             "caracter":"比利亚埃尔莫萨 ",
+             "pinyin":"Bǐ lì yà āi ěr mò sà ",
+             "lat":17.8409,
+            "lon":-92.6189
+        },
+        {
+            "id":"tamps",
+            "name_es":"Ciudad Victoria",
+            "caracter":"维多利亚城 ",
+            "pinyin":"Wéi duō lì yǎ chéng ",
+            "lat":23.7369,
+            "lon":-99.1411
+        },
+        {
+            "id":"tlax",
+            "name_es":"Tlaxcala",
+            "caracter":"特拉斯卡拉",
+            "pinyin":"Tè lā sī kǎ lā",
+            "lat":19.3139,
+            "lon":-98.2408
+        },
+        {
+            "id":"ver",
+            "name_es":"Xalapa",
+            "caracter":"哈拉帕",
+            "pinyin":"Hā lā pà",
+            "lat":19.1738,
+            "lon":-96.1342
+        },
+        {
+            "id":"yuc",
+            "name_es":"Mérida",
+            "caracter":"梅里达",
+            "pinyin":"Méi lǐ dá",
+            "lat":20.7099,
+            "lon":-89.0943
+        },
+        {
+            "id":"zac",
+            "name_es":"Zacatecas",
+            "caracter":"萨卡特卡斯",
+             "pinyin":"Sà kǎ tè kǎ sī ",
+             "lat":22.7709,
+             "lon":-102.5832
+         }
+    ]
+} 
